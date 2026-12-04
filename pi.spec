@@ -19,7 +19,7 @@
 %endif
 
 Name:		pi
-Version:	1.7.0
+Version:	1.8.0
 Release:	1
 Summary:	Minimal, extensible agent harness
 Group:		Development/Other
